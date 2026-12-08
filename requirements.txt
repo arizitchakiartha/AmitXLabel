@@ -1,0 +1,8 @@
+transformers>=5,<6
+huggingface-hub>=1.32,<3
+pyarrow>=19,<24
+accelerate
+simplejson
+torch>=2.4,<3
+filelock>=3.14
+ijson>=3.3
